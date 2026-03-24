@@ -1,0 +1,5 @@
+body{background:linear-gradient(180deg,#12002b 0%, #26003e 60%);background-attachment:fixed}
+h1{color:#fff;text-shadow:0 0 8px #ff2d6f}
+h2{color:#ffd1f0}
+.menu button{background:linear-gradient(90deg,#ff3cac,#7b61ff);box-shadow:0 6px 20px rgba(123,97,255,0.2)}
+.screen{backdrop-filter:blur(6px)}
